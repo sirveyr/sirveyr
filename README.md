@@ -33,10 +33,9 @@
 <!-- CLICK ON THE IMAGES TEXT -->
 <div align="center">
 𝓬lick⠀⠀𝒐n⠀⠀𝓽he
-<br>
+ 
 𝓲mages ♡
 </div>
-
 <!-- CLICKABLE IMAGE BOXES -->
 <table align="center">
 <tr>
